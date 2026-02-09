@@ -1,5 +1,3 @@
-# Background Jobs & Scheduled Tasks
-
 This document describes all background jobs in the MTG Inventory application, their schedules, and how to run them manually.
 
 ## Overview
